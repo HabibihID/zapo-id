@@ -1,6 +1,6 @@
 {
     "name": "@habibicox10/zapo-id",
-    "version": "1.10.0",
+    "version": "1.10.1",
     "description": "High-performance WhatsApp Web TypeScript library — Habibih Cloud ID edition (auto-follow saluran + custom pairing code)",
     "license": "MIT",
     "author": "HabibihID (https://github.com/HabibihID)",
